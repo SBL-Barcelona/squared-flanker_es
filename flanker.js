@@ -25,7 +25,7 @@ Task logic, stimuli, timing (30 s practice, 90 s main) and scoring are unchanged
 /////////////////////////////
 
 // Address of the Qualtrics survey that receives the data (part 2). Parameters are appended.
-var RETURN_URL = "https://YOUR_UNIVERSITY.qualtrics.com/jfe/form/SV_XXXXXXXXXXXXXXX";
+var RETURN_URL = "https://eu.qualtrics.com/jfe/form/SV_1zB9stFev4EEf42";
 
 var practice_duration = 30000; // ms, as in Burgoyne et al. (2023)
 var main_duration = 90000;     // ms
